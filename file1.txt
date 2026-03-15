@@ -2,5 +2,7 @@
 This is my file 1 for git course.
 adding more content to file one.
 
+Another marketing section added to file 1
+
 2024 is coming
 2025 is coming
