@@ -1,3 +1,6 @@
-This is my file 1 for git cours
 
+This is my file 1 for git course.
+adding more content to file one.
+
+2024 is coming
 2025 is coming
