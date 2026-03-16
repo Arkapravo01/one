@@ -7,3 +7,5 @@ One more bug detected and fixed
 Fourth bug fixed
 
 Fifth bug fixed
+
+Another fix for pinkmode
